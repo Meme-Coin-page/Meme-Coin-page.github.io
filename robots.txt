@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /meme-coin/
+Sitemap: https://meme-coin.github.io/sitemap.xml
